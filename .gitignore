@@ -1,0 +1,48 @@
+# Vendor installers, legacy binaries, and locally built releases
+*.exe
+*.dll
+*.zip
+*.7z
+*.msi
+*.pdb
+/4.5.0/
+/output/
+/vendor/
+
+# Local reverse-engineering and diagnostic artifacts
+/analysis/
+/build/
+/docs/images/
+*.i64
+*.idb
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+*.dmp
+*.mdmp
+*.etl
+*.pml
+*.log
+
+# Compiler intermediates and local caches
+*.o
+*.obj
+*.a
+*.lib
+__pycache__/
+.pytest_cache/
+
+# Editor and OS files
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Secrets and local configuration
+.env
+.env.*
+*.local
